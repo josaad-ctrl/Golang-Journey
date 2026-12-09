@@ -1,0 +1,6 @@
+# Editor backups and operating system metadata
+*~
+*.swp
+*.swo
+desktop.ini
+.DS_Store
